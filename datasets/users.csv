@@ -1,0 +1,501 @@
+user_id,age,gender,country,favorite_category,preferred_brand,budget
+USER_0001,53,Other,Japan,Fashion,LG,1950
+USER_0002,59,F,Netherlands,Gaming,Gucci,508
+USER_0003,34,F,France,Books,Google,865
+USER_0004,61,M,Spain,Watches,Apple,4513
+USER_0005,64,F,Italy,Home Appliances,Adidas,4563
+USER_0006,61,M,Spain,Gaming,Louis Vuitton,305
+USER_0007,34,F,Canada,Books,Nike,620
+USER_0008,42,M,India,Books,MSI,641
+USER_0009,23,M,France,Gaming,Samsung,397
+USER_0010,55,M,Italy,Electronics,LG,632
+USER_0011,39,Other,USA,Gaming,Asus,4244
+USER_0012,67,F,UK,Beauty,Google,3017
+USER_0013,52,Other,India,Laptops,Nikon,3710
+USER_0014,62,Other,Australia,Electronics,Intel,1437
+USER_0015,68,F,Australia,Shoes,DJI,1668
+USER_0016,53,Other,Brazil,Gaming,Nike,1753
+USER_0017,46,Other,France,Fashion,Amazon,2472
+USER_0018,62,M,Mexico,Watches,GoPro,1464
+USER_0019,54,M,UK,Watches,Intel,3671
+USER_0020,18,Other,Italy,Laptops,GoPro,2096
+USER_0021,25,Other,Brazil,Laptops,HP,657
+USER_0022,43,Other,Japan,Beauty,Dell,2777
+USER_0023,68,Other,France,Electronics,NVIDIA,3888
+USER_0024,71,Other,France,Home Appliances,Gucci,2129
+USER_0025,41,F,Netherlands,Laptops,Dell,3845
+USER_0026,64,Other,Spain,Fashion,NVIDIA,3738
+USER_0027,45,M,Mexico,Electronics,LG,3769
+USER_0028,65,F,USA,Phones,Adidas,1456
+USER_0029,68,Other,Netherlands,Books,Asus,4564
+USER_0030,41,M,India,Watches,NVIDIA,1808
+USER_0031,57,M,Japan,Watches,LG,2796
+USER_0032,70,F,France,Watches,Asus,164
+USER_0033,23,Other,USA,Phones,MSI,61
+USER_0034,37,M,India,Beauty,Apple,3115
+USER_0035,70,Other,Netherlands,Shoes,NVIDIA,126
+USER_0036,26,Other,Germany,Fashion,Adidas,2809
+USER_0037,54,M,Mexico,Gaming,GoPro,3545
+USER_0038,70,M,Spain,Electronics,GoPro,4819
+USER_0039,21,M,USA,Watches,Apple,308
+USER_0040,61,Other,Japan,Beauty,Nike,974
+USER_0041,34,M,Italy,Shoes,Canon,390
+USER_0042,68,F,Spain,Home Appliances,Adidas,1243
+USER_0043,56,M,Italy,Books,Nikon,3648
+USER_0044,22,M,Canada,Watches,HP,4791
+USER_0045,24,F,Mexico,Home Appliances,Louis Vuitton,2246
+USER_0046,57,M,Australia,Fashion,Sony,3042
+USER_0047,60,M,France,Books,Amazon,4576
+USER_0048,45,M,Germany,Fashion,GoPro,2643
+USER_0049,29,M,India,Gaming,HP,3919
+USER_0050,41,Other,India,Watches,Dell,1025
+USER_0051,69,Other,Australia,Electronics,Asus,3135
+USER_0052,59,Other,Mexico,Gaming,Louis Vuitton,358
+USER_0053,69,Other,Brazil,Fashion,GoPro,4792
+USER_0054,70,F,Germany,Fashion,HP,3068
+USER_0055,58,M,Japan,Gaming,Samsung,4387
+USER_0056,38,F,Spain,Fashion,Nikon,2550
+USER_0057,26,F,UK,Laptops,Sony,2709
+USER_0058,48,M,USA,Watches,Samsung,3226
+USER_0059,58,M,Canada,Laptops,Sony,663
+USER_0060,21,Other,Netherlands,Fashion,Apple,4532
+USER_0061,64,F,France,Beauty,Amazon,2425
+USER_0062,61,M,Japan,Books,Amazon,709
+USER_0063,58,Other,Australia,Fashion,Apple,1843
+USER_0064,36,F,India,Shoes,Intel,2507
+USER_0065,44,M,France,Electronics,Google,269
+USER_0066,74,Other,Canada,Phones,GoPro,2643
+USER_0067,49,M,Brazil,Beauty,Adidas,295
+USER_0068,64,F,Japan,Electronics,Nike,4127
+USER_0069,52,Other,Canada,Laptops,Amazon,704
+USER_0070,28,Other,Mexico,Home Appliances,NVIDIA,3222
+USER_0071,21,M,Brazil,Books,Canon,147
+USER_0072,73,M,Australia,Electronics,Intel,2246
+USER_0073,28,Other,Mexico,Phones,Samsung,1866
+USER_0074,21,Other,Mexico,Beauty,NVIDIA,1108
+USER_0075,36,F,Canada,Fashion,GoPro,2340
+USER_0076,25,F,Mexico,Laptops,Nike,4928
+USER_0077,40,Other,UK,Laptops,Amazon,224
+USER_0078,21,Other,UK,Laptops,Adidas,4200
+USER_0079,33,Other,Mexico,Laptops,Canon,2117
+USER_0080,30,M,Spain,Electronics,Nikon,2125
+USER_0081,36,F,Japan,Watches,HP,4696
+USER_0082,51,M,Italy,Beauty,Gucci,402
+USER_0083,29,F,Spain,Beauty,Canon,3700
+USER_0084,24,Other,USA,Books,Amazon,4626
+USER_0085,39,M,Netherlands,Shoes,Google,3859
+USER_0086,61,F,Mexico,Fashion,Sony,3096
+USER_0087,50,M,Italy,Fashion,MSI,3978
+USER_0088,53,M,India,Fashion,Samsung,848
+USER_0089,61,M,Italy,Laptops,Canon,3785
+USER_0090,41,F,Italy,Home Appliances,Amazon,1841
+USER_0091,25,M,Australia,Phones,Google,4665
+USER_0092,30,M,Italy,Laptops,LG,3887
+USER_0093,32,F,Netherlands,Laptops,Intel,2602
+USER_0094,69,Other,France,Laptops,Asus,2948
+USER_0095,19,M,Japan,Electronics,LG,2381
+USER_0096,44,F,Mexico,Laptops,Dell,3735
+USER_0097,73,Other,Brazil,Shoes,MSI,4704
+USER_0098,47,M,Italy,Books,GoPro,971
+USER_0099,60,F,France,Electronics,HP,4734
+USER_0100,38,F,Brazil,Electronics,Asus,1644
+USER_0101,71,F,Italy,Watches,Nike,2918
+USER_0102,33,F,France,Books,LG,4377
+USER_0103,31,Other,Mexico,Gaming,GoPro,587
+USER_0104,70,M,Netherlands,Laptops,Asus,1465
+USER_0105,40,M,Mexico,Laptops,Sony,913
+USER_0106,22,M,Japan,Beauty,GoPro,4777
+USER_0107,19,Other,UK,Electronics,DJI,2013
+USER_0108,57,F,Italy,Watches,Nikon,2471
+USER_0109,63,F,France,Books,Gucci,3329
+USER_0110,62,Other,Australia,Electronics,Apple,3909
+USER_0111,70,Other,Germany,Watches,MSI,1496
+USER_0112,46,F,Japan,Home Appliances,Gucci,1127
+USER_0113,55,F,Spain,Shoes,Apple,1382
+USER_0114,68,Other,Japan,Phones,NVIDIA,3224
+USER_0115,72,M,France,Home Appliances,Canon,3477
+USER_0116,47,M,Brazil,Phones,Dell,1475
+USER_0117,22,Other,Mexico,Phones,Amazon,1086
+USER_0118,72,M,Brazil,Home Appliances,Intel,3513
+USER_0119,72,M,Canada,Books,Adidas,812
+USER_0120,43,F,Japan,Fashion,Gucci,52
+USER_0121,45,M,Netherlands,Watches,Nikon,560
+USER_0122,30,Other,UK,Fashion,Adidas,3964
+USER_0123,28,Other,Mexico,Electronics,NVIDIA,4507
+USER_0124,42,M,USA,Beauty,Nike,4535
+USER_0125,61,M,Germany,Home Appliances,Dell,3599
+USER_0126,51,Other,India,Watches,GoPro,4848
+USER_0127,58,F,USA,Watches,Intel,3759
+USER_0128,21,F,Canada,Home Appliances,Intel,602
+USER_0129,55,F,UK,Phones,Gucci,2537
+USER_0130,31,F,Mexico,Home Appliances,Canon,2826
+USER_0131,49,M,Netherlands,Laptops,Intel,2192
+USER_0132,54,M,Brazil,Shoes,Google,811
+USER_0133,40,F,Japan,Books,Google,1981
+USER_0134,30,Other,UK,Shoes,Nike,1253
+USER_0135,57,M,India,Home Appliances,Apple,2333
+USER_0136,32,M,Canada,Shoes,Gucci,1512
+USER_0137,68,F,France,Beauty,GoPro,3585
+USER_0138,46,Other,India,Phones,Adidas,1239
+USER_0139,54,M,Germany,Phones,Amazon,647
+USER_0140,22,F,Mexico,Watches,Asus,4880
+USER_0141,26,Other,Mexico,Fashion,Canon,3799
+USER_0142,39,Other,Australia,Electronics,Dell,3854
+USER_0143,32,M,Japan,Gaming,Apple,4757
+USER_0144,39,M,Australia,Home Appliances,NVIDIA,266
+USER_0145,73,F,Spain,Laptops,Intel,3729
+USER_0146,67,M,USA,Laptops,Apple,4046
+USER_0147,68,M,Germany,Watches,MSI,2416
+USER_0148,29,M,France,Electronics,Gucci,4542
+USER_0149,69,F,France,Phones,Asus,4605
+USER_0150,66,M,UK,Shoes,Canon,546
+USER_0151,74,M,Spain,Fashion,Apple,4863
+USER_0152,34,M,Canada,Electronics,Apple,4414
+USER_0153,63,Other,Japan,Shoes,Apple,2447
+USER_0154,63,Other,Australia,Beauty,DJI,1549
+USER_0155,40,Other,Mexico,Books,Samsung,2293
+USER_0156,73,F,Australia,Watches,Nikon,997
+USER_0157,43,F,Japan,Laptops,Louis Vuitton,3438
+USER_0158,37,F,Netherlands,Phones,MSI,2343
+USER_0159,34,F,Netherlands,Beauty,Apple,2361
+USER_0160,38,F,UK,Phones,MSI,221
+USER_0161,26,Other,Japan,Beauty,Dell,1099
+USER_0162,51,F,Australia,Phones,LG,3289
+USER_0163,72,Other,USA,Fashion,Nikon,919
+USER_0164,40,F,Australia,Laptops,Adidas,1984
+USER_0165,70,Other,Italy,Home Appliances,Adidas,3959
+USER_0166,19,F,Netherlands,Books,Samsung,258
+USER_0167,44,M,France,Shoes,DJI,2761
+USER_0168,24,F,Italy,Watches,Asus,1450
+USER_0169,30,Other,Japan,Phones,Sony,754
+USER_0170,64,F,Netherlands,Fashion,NVIDIA,4263
+USER_0171,22,Other,France,Home Appliances,Nikon,3515
+USER_0172,41,Other,France,Books,GoPro,1773
+USER_0173,74,Other,Australia,Shoes,Dell,4265
+USER_0174,23,Other,Canada,Watches,Amazon,1736
+USER_0175,23,F,India,Electronics,NVIDIA,3698
+USER_0176,23,M,Brazil,Watches,Nikon,3389
+USER_0177,56,Other,Canada,Electronics,MSI,2953
+USER_0178,61,Other,Spain,Home Appliances,Intel,3891
+USER_0179,47,F,USA,Watches,NVIDIA,4305
+USER_0180,18,F,Netherlands,Beauty,MSI,3564
+USER_0181,43,Other,Germany,Electronics,Canon,2165
+USER_0182,22,Other,Germany,Beauty,LG,2509
+USER_0183,50,Other,Mexico,Watches,Nikon,1358
+USER_0184,44,F,India,Beauty,Amazon,4726
+USER_0185,27,F,France,Home Appliances,Nike,948
+USER_0186,57,Other,Brazil,Fashion,Samsung,883
+USER_0187,56,M,Mexico,Phones,Amazon,3474
+USER_0188,21,M,Italy,Beauty,Asus,310
+USER_0189,42,M,Italy,Fashion,Samsung,2499
+USER_0190,31,Other,India,Electronics,Sony,142
+USER_0191,59,M,Spain,Home Appliances,Apple,414
+USER_0192,70,Other,France,Home Appliances,Google,1346
+USER_0193,54,Other,France,Beauty,Asus,356
+USER_0194,65,M,Canada,Electronics,Louis Vuitton,1488
+USER_0195,58,F,Mexico,Electronics,Samsung,4794
+USER_0196,73,Other,Netherlands,Fashion,Louis Vuitton,1918
+USER_0197,18,M,Germany,Gaming,GoPro,571
+USER_0198,45,M,Japan,Home Appliances,Intel,3297
+USER_0199,20,F,USA,Beauty,Asus,2901
+USER_0200,31,F,Canada,Electronics,LG,419
+USER_0201,20,F,Japan,Laptops,Sony,999
+USER_0202,22,F,Brazil,Electronics,NVIDIA,2993
+USER_0203,52,Other,Spain,Shoes,Sony,2265
+USER_0204,71,M,Italy,Beauty,Sony,594
+USER_0205,30,F,Spain,Laptops,Google,2877
+USER_0206,28,F,Italy,Books,Amazon,4229
+USER_0207,45,Other,Canada,Beauty,Google,183
+USER_0208,37,Other,Italy,Fashion,Intel,931
+USER_0209,30,F,Canada,Shoes,LG,208
+USER_0210,63,M,France,Books,Gucci,4424
+USER_0211,48,Other,Italy,Laptops,GoPro,3660
+USER_0212,42,F,Germany,Watches,Asus,2356
+USER_0213,27,Other,India,Electronics,DJI,2620
+USER_0214,65,M,France,Beauty,LG,1995
+USER_0215,25,M,Australia,Watches,LG,617
+USER_0216,58,M,Germany,Shoes,MSI,3470
+USER_0217,53,F,France,Books,MSI,3131
+USER_0218,58,M,Germany,Home Appliances,Amazon,2837
+USER_0219,67,M,Netherlands,Phones,Apple,3398
+USER_0220,33,Other,Japan,Books,HP,375
+USER_0221,55,Other,Italy,Gaming,Apple,1490
+USER_0222,48,M,Spain,Home Appliances,HP,145
+USER_0223,43,F,Italy,Shoes,Canon,2360
+USER_0224,60,M,Japan,Electronics,Amazon,742
+USER_0225,60,Other,USA,Home Appliances,NVIDIA,588
+USER_0226,69,F,Spain,Shoes,MSI,1078
+USER_0227,35,Other,Spain,Shoes,Canon,1655
+USER_0228,68,Other,UK,Shoes,Gucci,4352
+USER_0229,64,Other,USA,Books,HP,270
+USER_0230,49,M,Japan,Phones,Nike,2524
+USER_0231,21,M,Spain,Books,Louis Vuitton,4649
+USER_0232,20,F,Spain,Gaming,Apple,106
+USER_0233,70,F,Canada,Beauty,Gucci,3688
+USER_0234,18,F,Italy,Fashion,Louis Vuitton,3053
+USER_0235,61,F,India,Beauty,Canon,3931
+USER_0236,44,Other,Canada,Books,Nike,1609
+USER_0237,36,F,UK,Fashion,Amazon,4241
+USER_0238,45,Other,India,Beauty,Asus,2617
+USER_0239,32,F,Italy,Laptops,LG,2060
+USER_0240,35,M,Germany,Electronics,DJI,1228
+USER_0241,26,Other,Australia,Electronics,Adidas,3083
+USER_0242,24,Other,India,Laptops,NVIDIA,1827
+USER_0243,24,M,France,Fashion,Adidas,298
+USER_0244,44,F,USA,Gaming,MSI,772
+USER_0245,59,Other,Spain,Laptops,Canon,976
+USER_0246,27,M,Japan,Electronics,Dell,3430
+USER_0247,40,F,Italy,Books,GoPro,4002
+USER_0248,66,F,Australia,Laptops,Samsung,65
+USER_0249,47,F,Japan,Watches,HP,3433
+USER_0250,24,F,USA,Books,MSI,1899
+USER_0251,37,F,France,Phones,Adidas,2465
+USER_0252,62,F,France,Gaming,MSI,813
+USER_0253,71,F,Japan,Phones,LG,2376
+USER_0254,37,M,Italy,Books,Nikon,3647
+USER_0255,69,M,Germany,Home Appliances,Gucci,3335
+USER_0256,39,Other,India,Beauty,Canon,2386
+USER_0257,48,F,Mexico,Beauty,Dell,181
+USER_0258,21,F,Germany,Electronics,Louis Vuitton,79
+USER_0259,68,M,Germany,Fashion,NVIDIA,1608
+USER_0260,33,F,France,Home Appliances,MSI,3567
+USER_0261,50,Other,Italy,Shoes,Google,1793
+USER_0262,22,Other,Canada,Electronics,Louis Vuitton,1411
+USER_0263,62,F,Canada,Home Appliances,Amazon,378
+USER_0264,30,Other,Japan,Watches,Asus,3586
+USER_0265,63,Other,Germany,Fashion,Gucci,2608
+USER_0266,37,Other,France,Shoes,HP,3554
+USER_0267,56,F,UK,Watches,Gucci,643
+USER_0268,71,F,Italy,Electronics,HP,1592
+USER_0269,31,F,USA,Shoes,Sony,918
+USER_0270,61,Other,Spain,Phones,Canon,2306
+USER_0271,28,F,Netherlands,Phones,Canon,1575
+USER_0272,69,F,Netherlands,Watches,NVIDIA,3325
+USER_0273,61,F,France,Books,Samsung,3080
+USER_0274,69,M,Netherlands,Laptops,Google,3041
+USER_0275,50,Other,Spain,Books,LG,1840
+USER_0276,26,Other,Canada,Laptops,Dell,1553
+USER_0277,24,Other,Italy,Phones,HP,3336
+USER_0278,72,F,Mexico,Beauty,Intel,3929
+USER_0279,36,Other,USA,Laptops,Nikon,1455
+USER_0280,19,M,Netherlands,Electronics,Amazon,1541
+USER_0281,47,F,France,Phones,Asus,1593
+USER_0282,66,Other,Italy,Fashion,Intel,850
+USER_0283,43,F,Germany,Home Appliances,Apple,3820
+USER_0284,32,F,USA,Watches,Samsung,733
+USER_0285,33,F,Japan,Beauty,Nikon,992
+USER_0286,34,F,Mexico,Laptops,MSI,3255
+USER_0287,20,M,Spain,Fashion,NVIDIA,1603
+USER_0288,71,Other,Japan,Gaming,Gucci,4219
+USER_0289,19,F,UK,Electronics,Nike,286
+USER_0290,40,F,Mexico,Fashion,Amazon,2473
+USER_0291,60,M,Italy,Books,Dell,2904
+USER_0292,41,M,Japan,Phones,Adidas,3182
+USER_0293,58,M,UK,Gaming,DJI,683
+USER_0294,56,F,India,Electronics,NVIDIA,3496
+USER_0295,60,Other,USA,Phones,Canon,111
+USER_0296,55,F,Brazil,Home Appliances,Adidas,3501
+USER_0297,38,F,Canada,Books,NVIDIA,2260
+USER_0298,36,F,Japan,Electronics,Dell,4318
+USER_0299,57,Other,France,Phones,Asus,4211
+USER_0300,28,M,Australia,Beauty,Sony,3380
+USER_0301,55,M,Mexico,Laptops,Gucci,2004
+USER_0302,41,M,India,Beauty,Samsung,3895
+USER_0303,19,M,Australia,Home Appliances,Sony,1442
+USER_0304,46,Other,Netherlands,Fashion,HP,3474
+USER_0305,25,F,Mexico,Fashion,Asus,4891
+USER_0306,70,Other,Mexico,Laptops,Samsung,2939
+USER_0307,53,Other,Canada,Books,Canon,2523
+USER_0308,62,Other,USA,Shoes,DJI,4599
+USER_0309,62,Other,Netherlands,Beauty,Dell,1449
+USER_0310,19,Other,Italy,Watches,GoPro,3728
+USER_0311,40,M,USA,Gaming,LG,325
+USER_0312,30,Other,Mexico,Beauty,Nikon,1023
+USER_0313,64,Other,USA,Beauty,Canon,596
+USER_0314,31,Other,Netherlands,Phones,LG,2822
+USER_0315,43,Other,Canada,Home Appliances,Dell,3797
+USER_0316,68,Other,USA,Home Appliances,Asus,3494
+USER_0317,69,Other,Spain,Shoes,MSI,95
+USER_0318,29,M,Mexico,Home Appliances,LG,2746
+USER_0319,34,F,India,Beauty,NVIDIA,4998
+USER_0320,68,Other,Germany,Books,Google,3647
+USER_0321,62,M,Mexico,Phones,MSI,822
+USER_0322,25,F,France,Beauty,Gucci,1898
+USER_0323,43,F,Italy,Gaming,Intel,1148
+USER_0324,20,Other,Italy,Fashion,Nike,2372
+USER_0325,35,Other,Spain,Fashion,Louis Vuitton,2352
+USER_0326,20,F,India,Shoes,Dell,266
+USER_0327,70,Other,Mexico,Shoes,LG,4656
+USER_0328,30,M,Australia,Fashion,Nikon,949
+USER_0329,19,Other,Mexico,Laptops,Dell,1943
+USER_0330,29,Other,Mexico,Electronics,Canon,3393
+USER_0331,26,M,France,Books,Louis Vuitton,1725
+USER_0332,72,M,UK,Home Appliances,Nike,3814
+USER_0333,37,Other,Canada,Home Appliances,Nikon,2722
+USER_0334,60,F,Brazil,Fashion,DJI,4472
+USER_0335,48,F,India,Watches,Dell,1282
+USER_0336,54,M,Mexico,Gaming,NVIDIA,2445
+USER_0337,67,M,Germany,Fashion,Gucci,4945
+USER_0338,18,M,Brazil,Books,GoPro,2398
+USER_0339,49,F,Netherlands,Books,GoPro,2263
+USER_0340,18,M,France,Laptops,Dell,3442
+USER_0341,31,M,India,Gaming,Nikon,266
+USER_0342,21,M,Mexico,Laptops,Adidas,3262
+USER_0343,21,F,Spain,Books,Dell,771
+USER_0344,25,Other,Mexico,Fashion,Adidas,3837
+USER_0345,42,Other,Mexico,Gaming,Amazon,1301
+USER_0346,32,M,Mexico,Fashion,MSI,2080
+USER_0347,36,M,Germany,Laptops,Nikon,1515
+USER_0348,61,M,USA,Phones,Asus,1176
+USER_0349,45,M,France,Beauty,Dell,799
+USER_0350,30,M,Australia,Books,MSI,2148
+USER_0351,32,F,Germany,Beauty,Intel,2413
+USER_0352,18,M,USA,Books,DJI,4842
+USER_0353,67,Other,Brazil,Shoes,Intel,1144
+USER_0354,63,Other,Japan,Fashion,LG,3251
+USER_0355,25,Other,Netherlands,Watches,Nike,1578
+USER_0356,50,M,Japan,Gaming,Adidas,3454
+USER_0357,30,Other,Italy,Beauty,Nikon,3204
+USER_0358,55,F,UK,Watches,Google,4489
+USER_0359,19,F,USA,Home Appliances,Samsung,2422
+USER_0360,65,Other,Netherlands,Beauty,GoPro,4208
+USER_0361,65,Other,Netherlands,Home Appliances,Nikon,4556
+USER_0362,45,F,Germany,Beauty,Louis Vuitton,1867
+USER_0363,45,M,Netherlands,Gaming,Louis Vuitton,1248
+USER_0364,31,Other,Italy,Fashion,Nike,2036
+USER_0365,74,F,Germany,Gaming,Canon,2561
+USER_0366,55,Other,Brazil,Beauty,Samsung,4223
+USER_0367,39,M,Italy,Phones,MSI,3793
+USER_0368,30,M,USA,Home Appliances,Apple,3374
+USER_0369,74,F,Spain,Laptops,MSI,2451
+USER_0370,64,M,Brazil,Gaming,Intel,4306
+USER_0371,56,F,Australia,Watches,Asus,522
+USER_0372,62,Other,Netherlands,Electronics,Intel,1934
+USER_0373,49,M,India,Gaming,Asus,361
+USER_0374,70,F,UK,Phones,Samsung,298
+USER_0375,64,F,Mexico,Laptops,Asus,4939
+USER_0376,37,F,Italy,Home Appliances,GoPro,1963
+USER_0377,27,M,Australia,Fashion,Louis Vuitton,1381
+USER_0378,36,M,UK,Electronics,Nike,1915
+USER_0379,19,F,Italy,Fashion,NVIDIA,4003
+USER_0380,56,F,Netherlands,Fashion,Nikon,2172
+USER_0381,27,Other,Spain,Phones,Asus,1304
+USER_0382,58,M,Australia,Gaming,Samsung,4180
+USER_0383,51,M,Japan,Watches,DJI,4085
+USER_0384,41,Other,Italy,Shoes,Adidas,962
+USER_0385,36,F,Canada,Watches,Sony,2447
+USER_0386,34,F,Netherlands,Shoes,Canon,969
+USER_0387,74,F,Brazil,Fashion,Gucci,4440
+USER_0388,72,F,France,Laptops,LG,663
+USER_0389,34,Other,Italy,Gaming,MSI,4610
+USER_0390,25,F,Spain,Phones,Google,3241
+USER_0391,71,F,France,Fashion,LG,443
+USER_0392,43,Other,India,Watches,Gucci,3565
+USER_0393,25,Other,UK,Books,NVIDIA,1672
+USER_0394,29,Other,Japan,Books,Canon,3020
+USER_0395,19,M,USA,Beauty,DJI,2204
+USER_0396,22,M,Germany,Home Appliances,Nike,2286
+USER_0397,34,M,Canada,Beauty,Gucci,604
+USER_0398,63,M,Canada,Watches,DJI,3125
+USER_0399,74,M,Germany,Laptops,HP,1814
+USER_0400,37,F,Mexico,Shoes,Samsung,4100
+USER_0401,34,M,Brazil,Phones,Nikon,121
+USER_0402,44,Other,Netherlands,Shoes,GoPro,1093
+USER_0403,19,Other,Australia,Laptops,NVIDIA,359
+USER_0404,23,F,Germany,Shoes,DJI,2536
+USER_0405,56,F,Spain,Watches,Sony,4064
+USER_0406,50,F,Mexico,Books,Asus,1097
+USER_0407,32,Other,Japan,Shoes,LG,4419
+USER_0408,37,Other,USA,Home Appliances,Adidas,337
+USER_0409,61,M,Spain,Gaming,Apple,496
+USER_0410,34,M,USA,Gaming,Canon,771
+USER_0411,69,Other,UK,Home Appliances,NVIDIA,4552
+USER_0412,74,F,Japan,Gaming,Asus,997
+USER_0413,40,M,Canada,Laptops,Samsung,607
+USER_0414,34,M,Canada,Watches,Asus,1706
+USER_0415,31,F,Australia,Electronics,Nikon,4913
+USER_0416,23,Other,France,Home Appliances,Samsung,2561
+USER_0417,56,F,India,Home Appliances,Samsung,1535
+USER_0418,73,F,Brazil,Watches,Nikon,1257
+USER_0419,58,Other,Germany,Books,Dell,1053
+USER_0420,21,M,India,Gaming,LG,3792
+USER_0421,41,Other,Mexico,Shoes,Gucci,958
+USER_0422,46,F,Italy,Phones,GoPro,3398
+USER_0423,35,Other,France,Shoes,MSI,4197
+USER_0424,41,M,Italy,Shoes,MSI,1474
+USER_0425,26,M,Canada,Gaming,Adidas,1725
+USER_0426,36,F,Spain,Home Appliances,Canon,128
+USER_0427,18,F,India,Shoes,Samsung,1534
+USER_0428,23,F,Canada,Fashion,Asus,4835
+USER_0429,24,F,Spain,Home Appliances,Nike,3801
+USER_0430,19,Other,Australia,Beauty,Intel,3906
+USER_0431,24,F,India,Watches,Dell,2144
+USER_0432,53,Other,Brazil,Books,NVIDIA,417
+USER_0433,18,F,India,Gaming,MSI,1926
+USER_0434,60,M,France,Fashion,DJI,3656
+USER_0435,68,F,Canada,Laptops,Gucci,1445
+USER_0436,68,F,France,Gaming,Louis Vuitton,2681
+USER_0437,28,Other,India,Fashion,GoPro,1992
+USER_0438,66,F,India,Watches,Samsung,111
+USER_0439,40,M,Japan,Fashion,GoPro,2258
+USER_0440,46,F,Australia,Beauty,Sony,3478
+USER_0441,73,M,Netherlands,Home Appliances,Samsung,4514
+USER_0442,67,M,USA,Gaming,GoPro,3846
+USER_0443,54,Other,Spain,Laptops,Nike,2541
+USER_0444,62,Other,Netherlands,Phones,Apple,477
+USER_0445,59,M,Italy,Gaming,DJI,3383
+USER_0446,42,Other,Brazil,Gaming,Amazon,4054
+USER_0447,44,M,Brazil,Phones,Nikon,1670
+USER_0448,50,M,Italy,Beauty,Samsung,3949
+USER_0449,26,F,Australia,Home Appliances,LG,808
+USER_0450,60,M,Germany,Watches,MSI,1118
+USER_0451,18,Other,Japan,Gaming,Sony,3357
+USER_0452,54,M,Mexico,Beauty,Intel,3567
+USER_0453,47,Other,Mexico,Laptops,HP,4587
+USER_0454,22,M,Spain,Beauty,GoPro,3634
+USER_0455,71,F,Mexico,Watches,Canon,2123
+USER_0456,37,M,Netherlands,Electronics,Gucci,2871
+USER_0457,40,F,Japan,Watches,Google,1488
+USER_0458,23,Other,Netherlands,Shoes,Samsung,614
+USER_0459,52,Other,Germany,Electronics,Nike,2368
+USER_0460,49,Other,India,Laptops,Nike,3883
+USER_0461,19,M,Brazil,Phones,DJI,4496
+USER_0462,30,F,Italy,Phones,Louis Vuitton,1570
+USER_0463,38,M,France,Home Appliances,Gucci,3996
+USER_0464,41,F,India,Fashion,Apple,1096
+USER_0465,30,F,France,Electronics,LG,4481
+USER_0466,66,F,Mexico,Watches,Apple,3584
+USER_0467,69,M,UK,Beauty,NVIDIA,2505
+USER_0468,47,F,Canada,Books,Nikon,4733
+USER_0469,37,Other,Japan,Beauty,Louis Vuitton,1679
+USER_0470,74,F,Germany,Electronics,Samsung,4161
+USER_0471,41,F,Mexico,Home Appliances,LG,4432
+USER_0472,19,M,Australia,Gaming,LG,3289
+USER_0473,42,M,Canada,Fashion,Nike,935
+USER_0474,43,F,Japan,Gaming,Adidas,2575
+USER_0475,47,Other,Australia,Laptops,Gucci,3282
+USER_0476,50,F,Japan,Beauty,LG,661
+USER_0477,55,M,Italy,Electronics,Nike,4826
+USER_0478,32,Other,Spain,Laptops,LG,1230
+USER_0479,21,F,Canada,Phones,Canon,3121
+USER_0480,27,F,Brazil,Fashion,Asus,2465
+USER_0481,38,M,France,Watches,HP,3270
+USER_0482,25,F,Mexico,Laptops,Louis Vuitton,2858
+USER_0483,41,M,Japan,Books,DJI,4076
+USER_0484,66,F,Spain,Phones,Google,2563
+USER_0485,57,Other,Brazil,Watches,GoPro,1266
+USER_0486,69,M,UK,Beauty,Asus,981
+USER_0487,44,F,Canada,Watches,Nike,3028
+USER_0488,53,F,France,Books,Nike,4645
+USER_0489,60,Other,UK,Gaming,HP,1813
+USER_0490,62,M,Spain,Phones,LG,3497
+USER_0491,41,Other,Australia,Beauty,Google,4949
+USER_0492,56,M,Mexico,Shoes,Nike,403
+USER_0493,73,F,Spain,Watches,LG,4058
+USER_0494,32,M,Japan,Phones,Intel,4068
+USER_0495,62,Other,Brazil,Beauty,Amazon,1567
+USER_0496,30,F,Netherlands,Shoes,Louis Vuitton,3102
+USER_0497,26,Other,Netherlands,Fashion,LG,3288
+USER_0498,57,F,Canada,Watches,Asus,793
+USER_0499,50,Other,Canada,Phones,LG,611
+USER_0500,64,F,India,Books,DJI,559
